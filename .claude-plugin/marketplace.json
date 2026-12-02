@@ -1,0 +1,17 @@
+{
+  "name": "qubitpengu-mods",
+  "owner": { "name": "QubitPengu" },
+  "metadata": { "description": "Mods for Claude Code: a side panel with context, usage limits and files, and image previews on hover" },
+  "plugins": [
+    {
+      "name": "side-panel",
+      "source": "./side-panel",
+      "description": "Docked side panel for Claude Code: context usage, usage limits and a live file tree"
+    },
+    {
+      "name": "image-preview",
+      "source": "./image-preview",
+      "description": "Hover a pasted [Image #N] to preview the picture above the prompt"
+    }
+  ]
+}

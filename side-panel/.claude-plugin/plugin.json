@@ -1,0 +1,20 @@
+{
+  "name": "side-panel",
+  "version": "0.1.0",
+  "description": "Docked side panel for Claude Code: context usage, usage limits and a live file tree with diffs",
+  "author": {
+    "name": "QubitPengu"
+  },
+  "license": "MIT",
+  "keywords": [
+    "panel",
+    "context",
+    "usage",
+    "file-tree",
+    "mod"
+  ],
+  "types": "./types/index.d.ts",
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/qubitpengu/pengu-mods/tree/main/side-panel",
+  "repository": "https://github.com/qubitpengu/pengu-mods"
+}
